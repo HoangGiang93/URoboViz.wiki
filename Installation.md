@@ -1,5 +1,3 @@
-Welcome to the URoboViz wiki!
-
 # Installation on Ubuntu 20.04 using Visual Studio Code
 ### 1. Create a project in Unreal Engine (4.27.2 or latest version 5.0.0)
 #### For Unreal Engine 4.27.2
