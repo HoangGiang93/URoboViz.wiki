@@ -38,7 +38,7 @@ Welcome to the URoboViz wiki!
 * Now you can build the project with Visual Studio Code or any IDE. For example in Visual Studio Code you can press _Ctrl + Shift + B_ and type `<project_name>Editor Linux Development Build` to rebuild the project from the IDE. Don't forget the postfix `Editor` after the `<project_name>`!
 <img src="https://user-images.githubusercontent.com/64316740/163895512-7d1d3305-c55c-4155-b6f8-e6a5a26bea10.png" width="960">
 
-### 2. Setup the plugins (same for Unreal Engine 4.27.2 or 5.0.0)
+### 2. Setup the plugins
 * Create folder _Plugins_ inside the Project folder, clone these 3 repositories
 ```
 git clone git@github.com:HoangGiang93/URoboViz.git
